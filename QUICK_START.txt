@@ -1,0 +1,61 @@
+# 🚀 QUICK START GUIDE
+
+## Langkah 1: Install Streamlit
+```
+pip install streamlit
+```
+
+## Langkah 2: Jalankan Aplikasi
+Buka PowerShell/Terminal di folder TA-12, lalu jalankan:
+```
+streamlit run app.py
+```
+
+## ✅ Aplikasi Siap!
+Aplikasi akan membuka di browser otomatis pada http://localhost:8501
+
+---
+
+## 📝 FITUR APLIKASI
+
+### 🏠 HOME PAGE
+- Statistik ringkas model (Akurasi, Dataset, Spam Count)
+- Penjelasan tentang aplikasi
+- Visualisasi distribusi data
+- Confusion matrix
+
+### 📊 ANALISIS MODEL
+- Detailed performance metrics
+- Sample pesan HAM dan SPAM
+- Dataset statistics
+
+### 🔍 KLASIFIKASI SMS
+- Input field untuk memasukkan SMS
+- Real-time prediction dengan confidence score
+- Beautiful result visualization
+- Contoh SMS yang bisa langsung dicoba
+- Analisis teks detail
+
+---
+
+## 🎨 DESIGN HIGHLIGHTS
+
+✨ Modern gradient design (Purple & Pink)
+✨ Interactive Plotly charts
+✨ Responsive layout
+✨ Smooth animations
+✨ Color-coded results (Green = HAM, Red = SPAM)
+✨ Professional UI/UX
+
+---
+
+## 💡 TIPS
+
+- Gunakan menu sidebar untuk navigasi antar halaman
+- Coba contoh SMS yang sudah disediakan
+- Lihat confidence score untuk mengerti tingkat kepercayaan prediksi
+- Refresh halaman jika ada loading issue
+
+---
+
+**Enjoy your SMS Classifier Application! 🎉**
